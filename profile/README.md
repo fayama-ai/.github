@@ -17,7 +17,7 @@ Basée à Dakar (Sénégal), FAYAMA.AI transforme des données dispersées (imag
 |---|---|
 | Suivi des cultures · Crop monitoring | Surveillance satellite, inspection par drone, estimation des rendements avant récolte |
 | Alerte précoce · Early warning | Risques de sécheresse, d'inondation et d'insécurité alimentaire |
-| Conseil agricole · Farm advisory | Diagnostic par photo, conseils dans les langues locales, par SMS ou message vocal |
+| Conseil agricole · Farm advisory | Conseils dans les langues locales, par SMS ou message vocal |
 | Ciblage et décision publique · Targeting and policy | Cartes de vulnérabilité, ciblage de la pauvreté, simulations, évaluations d'impact |
 
 ## Nos orientations 2027-2028 · Our focus for 2027-2028
