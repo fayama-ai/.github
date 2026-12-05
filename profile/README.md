@@ -7,9 +7,9 @@
   <i>Artificial intelligence for African agriculture and food security.</i>
 </p>
 
-Basée à Dakar (Sénégal), FAYAMA.AI transforme des données dispersées — images satellites, relevés de terrain, météo, prix des marchés — en alertes, prévisions et conseils utilisables par les agriculteurs, les coopératives et les institutions.
+Basée à Dakar (Sénégal), FAYAMA.AI transforme des données dispersées (images satellites, relevés de terrain, météo, prix des marchés) en alertes, prévisions et conseils utilisables par les agriculteurs, les coopératives et les institutions.
 
-*Based in Dakar, Senegal, FAYAMA.AI turns scattered data — satellite imagery, field surveys, weather and market prices — into alerts, forecasts and advice that farmers, cooperatives and institutions can act on.*
+*Based in Dakar, Senegal, FAYAMA.AI turns scattered data (satellite imagery, field surveys, weather and market prices) into alerts, forecasts and advice that farmers, cooperatives and institutions can act on.*
 
 ## Ce que nous construisons · What we build
 
@@ -22,9 +22,9 @@ Basée à Dakar (Sénégal), FAYAMA.AI transforme des données dispersées — i
 
 ## Nos principes · Our principles
 
-- **Hors ligne d'abord · Offline first** — des outils qui fonctionnent avec une connexion faible.
-- **Données responsables · Responsible data** — aucune donnée personnelle dans nos dépôts ; protection des agriculteurs et des ménages avant tout.
-- **Pensé pour le terrain africain · Built for African contexts** — des modèles évalués sur des situations réelles du continent.
+- **Hors ligne d'abord · Offline first** : des outils qui fonctionnent avec une connexion faible.
+- **Données responsables · Responsible data** : aucune donnée personnelle dans nos dépôts ; protection des agriculteurs et des ménages avant tout.
+- **Pensé pour le terrain africain · Built for African contexts** : des modèles évalués sur des situations réelles du continent.
 
 ---
 
