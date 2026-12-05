@@ -20,6 +20,20 @@ Basée à Dakar (Sénégal), FAYAMA.AI transforme des données dispersées (imag
 | Conseil agricole · Farm advisory | Diagnostic par photo, conseils dans les langues locales, par SMS ou message vocal |
 | Ciblage et décision publique · Targeting and policy | Cartes de vulnérabilité, ciblage de la pauvreté, simulations, évaluations d'impact |
 
+## Nos orientations 2027-2028 · Our focus for 2027-2028
+
+- **Un service phare · One flagship service** : des alertes agro-climatiques et des prévisions de rendement à l'échelle de la commune et de la coopérative, diffusées par SMS et message vocal en langues locales.
+  *Agro-climatic alerts and yield forecasts at municipality and cooperative level, delivered by SMS and voice message in local languages.*
+- **Des données ouvertes · Open data** : images Sentinel-2, pluviométrie CHIRPS, réanalyse ERA5 et indicateurs WaPOR, combinées aux enquêtes de terrain.
+  *Sentinel-2 imagery, CHIRPS rainfall, ERA5 reanalysis and WaPOR indicators, combined with field surveys.*
+- **Validé sur le terrain · Validated in the field** : des pilotes avec des coopératives au Sénégal et au Burkina Faso pendant la saison des pluies 2027, avec une mesure des erreurs de prévision avant toute mise à l'échelle.
+  *Pilots with cooperatives in Senegal and Burkina Faso during the 2027 rainy season, measuring forecast errors before any scale-up.*
+- **Intégré aux systèmes existants · Built into existing systems** : des interfaces ouvertes pour travailler avec les services nationaux de météorologie, de statistique et de conseil agricole.
+  *Open interfaces to work with national meteorological, statistical and agricultural advisory services.*
+
+Institutions, coopératives, chercheurs et bailleurs intéressés par ces travaux : nous cherchons des partenaires.
+*Institutions, cooperatives, researchers and funders interested in this work: we are looking for partners.*
+
 ## Nos principes · Our principles
 
 - **Hors ligne d'abord · Offline first** : des outils qui fonctionnent avec une connexion faible.
