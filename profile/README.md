@@ -1,7 +1,11 @@
-# FAYAMA.AI
+<p align="center">
+  <img src="https://raw.githubusercontent.com/fayama-ai/.github/main/profile/fayama-logo.png" alt="FAYAMA.AI" width="360">
+</p>
 
-**L'intelligence artificielle au service de l'agriculture et de la sécurité alimentaire en Afrique.**
-*Artificial intelligence for African agriculture and food security.*
+<p align="center">
+  <b>L'intelligence artificielle au service de l'agriculture et de la sécurité alimentaire en Afrique.</b><br>
+  <i>Artificial intelligence for African agriculture and food security.</i>
+</p>
 
 Basée à Dakar (Sénégal), FAYAMA.AI transforme des données dispersées — images satellites, relevés de terrain, météo, prix des marchés — en alertes, prévisions et conseils utilisables par les agriculteurs, les coopératives et les institutions.
 
