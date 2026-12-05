@@ -1,0 +1,7 @@
+{
+  "name": "CI Python FAYAMA.AI",
+  "description": "Lint (ruff) et tests (pytest) pour les projets Python de l'organisation.",
+  "iconName": "octicon package",
+  "categories": ["Python"],
+  "filePatterns": ["pyproject.toml$"]
+}

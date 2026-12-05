@@ -1,0 +1,33 @@
+name: "🐛 Bug"
+description: Signaler un comportement incorrect · Report something that does not work
+labels: ["type: bug", "status: triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Merci ! N'incluez **aucune donnée personnelle** (noms, téléphones, GPS de ménages) ni aucun secret dans ce ticket.
+  - type: textarea
+    id: description
+    attributes:
+      label: Que se passe-t-il ? · What happened?
+      description: Décrivez le problème et le comportement attendu.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Étapes pour reproduire · Steps to reproduce
+      placeholder: |
+        1. ...
+        2. ...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version, branche ou commit · Version, branch or commit
+  - type: textarea
+    id: logs
+    attributes:
+      label: Journaux ou captures · Logs or screenshots
+      render: shell

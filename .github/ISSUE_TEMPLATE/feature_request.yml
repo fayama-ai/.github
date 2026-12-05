@@ -1,0 +1,24 @@
+name: "✨ Fonctionnalité · Feature"
+description: Proposer une amélioration · Suggest an improvement
+labels: ["type: feature", "status: triage"]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: Besoin · Need
+      description: Quel problème cela résout-il, et pour qui (agriculteurs, coopératives, ministère, équipe interne) ?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposition · Proposal
+      description: Décrivez la solution envisagée.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Critères d'acceptation · Acceptance criteria
+      placeholder: |
+        - [ ] ...

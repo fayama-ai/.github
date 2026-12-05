@@ -1,0 +1,35 @@
+name: "🗂️ Demande de données · Data request"
+description: Demander l'accès à un jeu de données ou l'ajout d'une source · Request a dataset or a new data source
+labels: ["type: data", "status: triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ⚠️ Ne joignez **jamais** de données à ce ticket. Décrivez seulement la source ; l'accès est accordé hors de GitHub.
+  - type: input
+    id: source
+    attributes:
+      label: Source · Source
+      description: Satellite, enquête, météo, prix de marché, recensement, partenaire…
+    validations:
+      required: true
+  - type: textarea
+    id: purpose
+    attributes:
+      label: Usage prévu · Intended use
+    validations:
+      required: true
+  - type: dropdown
+    id: sensitivity
+    attributes:
+      label: Sensibilité · Sensitivity
+      options:
+        - Publique · Public
+        - Interne · Internal
+        - Contient des données personnelles · Contains personal data
+    validations:
+      required: true
+  - type: input
+    id: licence
+    attributes:
+      label: Licence ou accord de partage · Licence or data-sharing agreement
