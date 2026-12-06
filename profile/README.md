@@ -7,6 +7,10 @@
   <i>Artificial intelligence for African agriculture and food security.</i>
 </p>
 
+<p align="center">
+  🌐 <a href="https://fayama-ai.netlify.app/fr">Site web (français)</a> · <a href="https://fayama-ai.netlify.app">Website (English)</a>
+</p>
+
 Basée à Dakar (Sénégal), FAYAMA.AI transforme des données dispersées (images satellites, relevés de terrain, météo, prix des marchés) en alertes, prévisions et conseils utilisables par les agriculteurs, les coopératives et les institutions.
 
 *Based in Dakar, Senegal, FAYAMA.AI turns scattered data (satellite imagery, field surveys, weather and market prices) into alerts, forecasts and advice that farmers, cooperatives and institutions can act on.*
@@ -51,6 +55,8 @@ Ressources publiques · *Public resources* :
 - [Apprendre R pour analyser les données PASEC](https://pasec2024-data-to-policy.github.io/manuel-r/) · *Learning R to analyse PASEC data*
 - [Ressources de l'atelier PASEC2024](https://pasec2024-data-to-policy.github.io/) · *PASEC2024 workshop resources*
 
+Plus de détails sur notre site · *More on our website* : [Formation](https://fayama-ai.netlify.app/fr/about#training) · [*Training*](https://fayama-ai.netlify.app/about#training)
+
 ## Nos principes · Our principles
 
 - **Hors ligne d'abord · Offline first** : des outils qui fonctionnent avec une connexion faible.
@@ -59,4 +65,4 @@ Ressources publiques · *Public resources* :
 
 ---
 
-📍 Dakar, Sénégal · Sénégal & Burkina Faso
+📍 Dakar, Sénégal · Sénégal & Burkina Faso · 🌐 [fayama-ai.netlify.app](https://fayama-ai.netlify.app)
