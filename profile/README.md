@@ -34,6 +34,23 @@ Basée à Dakar (Sénégal), FAYAMA.AI transforme des données dispersées (imag
 Institutions, coopératives, chercheurs et bailleurs intéressés par ces travaux : nous cherchons des partenaires.
 *Institutions, cooperatives, researchers and funders interested in this work: we are looking for partners.*
 
+## Formation et renforcement de capacités · Training and capacity building
+
+Notre équipe anime des formations en science des données, intelligence artificielle et analyse spatiale avec des institutions partenaires au Sénégal et en Afrique de l'Ouest.
+
+*Our team runs training in data science, artificial intelligence and spatial analysis with partner institutions in Senegal and West Africa.*
+
+| Programme | Partenaires · Partners | Public · Audience |
+|---|---|---|
+| PASEC2024 : des données aux politiques · *From data to policy* | CRES et PASEC-CONFEMEN | Atelier régional : analyser les micro-données PASEC2024 avec R et rédiger des notes de politique éducative · *Regional workshop on PASEC2024 microdata and education policy briefs* |
+| Data science et IA pour la réassurance · *Data science and AI for reinsurance* | SEN-RE (Sénégalaise de Réassurance) | Formation exécutive · *Executive training* |
+| Statistique exploratoire spatiale · *Exploratory spatial statistics* | ENSAE Pierre Ndiaye (Dakar) | Élèves ingénieurs statisticiens (ISEP3) · *Statistics engineering students* |
+| Académie Data-to-Policy | Initiative 50x2030 au Sénégal, Institut des Algorithmes du Sénégal, Development Gateway | Module Data Science et IA · *Data science and AI module* |
+
+Ressources publiques · *Public resources* :
+- [Apprendre R pour analyser les données PASEC](https://pasec2024-data-to-policy.github.io/manuel-r/) · *Learning R to analyse PASEC data*
+- [Ressources de l'atelier PASEC2024](https://pasec2024-data-to-policy.github.io/) · *PASEC2024 workshop resources*
+
 ## Nos principes · Our principles
 
 - **Hors ligne d'abord · Offline first** : des outils qui fonctionnent avec une connexion faible.
