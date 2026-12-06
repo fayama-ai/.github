@@ -32,8 +32,8 @@ Basée à Dakar (Sénégal), FAYAMA.AI transforme des données dispersées (imag
   *Sentinel-2 imagery, CHIRPS rainfall, ERA5 reanalysis and WaPOR indicators, combined with field surveys.*
 - **Validé sur le terrain · Validated in the field** : des pilotes avec des coopératives au Sénégal et au Burkina Faso pendant la saison des pluies 2027, avec une mesure des erreurs de prévision avant toute mise à l'échelle.
   *Pilots with cooperatives in Senegal and Burkina Faso during the 2027 rainy season, measuring forecast errors before any scale-up.*
-- **Intégré aux systèmes existants · Built into existing systems** : des interfaces ouvertes pour travailler avec les services nationaux de météorologie, de statistique et de conseil agricole.
-  *Open interfaces to work with national meteorological, statistical and agricultural advisory services.*
+- **Intégré aux systèmes existants · Built into existing systems** : des interfaces ouvertes pour travailler avec les services nationaux de météorologie, de statistique et de conseil agricole, et des résultats documentés selon les cadres d'assurance qualité de la statistique officielle.
+  *Open interfaces to work with national meteorological, statistical and agricultural advisory services, with outputs documented against official statistics quality assurance frameworks.*
 
 Institutions, coopératives, chercheurs et bailleurs intéressés par ces travaux : nous cherchons des partenaires.
 *Institutions, cooperatives, researchers and funders interested in this work: we are looking for partners.*
@@ -76,6 +76,7 @@ Ce sont des prototypes en cours d'évaluation ; les dépôts contiennent le code
 
 - **Hors ligne d'abord · Offline first** : des outils qui fonctionnent avec une connexion faible.
 - **Données responsables · Responsible data** : aucune donnée personnelle dans nos dépôts ; protection des agriculteurs et des ménages avant tout.
+- **Souveraineté des données · Data sovereignty** : des outils conçus pour pouvoir être installés chez nos partenaires institutionnels, afin que les microdonnées ne quittent pas l'institution. · *Tools designed so they can run on our institutional partners' own infrastructure, so microdata never leave the institution.*
 - **Pensé pour le terrain africain · Built for African contexts** : des modèles évalués sur des situations réelles du continent.
 
 ---
