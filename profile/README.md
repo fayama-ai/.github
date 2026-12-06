@@ -57,6 +57,21 @@ Ressources publiques · *Public resources* :
 
 Plus de détails sur notre site · *More on our website* : [Formation](https://fayama-ai.netlify.app/fr/about#training) · [*Training*](https://fayama-ai.netlify.app/about#training)
 
+## Agents de données vérifiables · Verifiable data agents
+
+Notre équipe développe des assistants IA qui répondent, en français ou en anglais, à des questions sur des données de sécurité alimentaire et de santé publique. Chaque réponse est traçable : le modèle lit des données agrégées par des outils en lecture seule, les chiffres viennent de ces outils et les mises en garde restent visibles. Aucune donnée individuelle n'est transmise au modèle.
+
+*Our team builds AI assistants that answer questions, in French or English, about food security and public health data. Every answer is traceable: the model reads aggregate data through read-only tools, figures come from those tools and cautions stay visible. No individual data is sent to the model.*
+
+| Assistant | Domaine · Domain |
+|---|---|
+| [ensa-chad-data-assistant](https://github.com/Abson-dev/ensa-chad-data-assistant) | Enquêtes de sécurité alimentaire au Tchad · *Food security surveys in Chad* |
+| [wfp-chad-data-assistant](https://github.com/Abson-dev/wfp-chad-data-assistant) | Enquêtes de résilience au Tchad · *Resilience surveys in Chad* |
+| [mdo-niger-assistant](https://github.com/Abson-dev/mdo-niger-assistant) | Surveillance des maladies au Niger · *Disease surveillance in Niger* |
+| [ituri-assistant](https://github.com/Abson-dev/ituri-assistant) | Surveillance épidémiologique en Ituri (RDC) · *Disease surveillance in Ituri, DRC* |
+
+Ce sont des prototypes en cours d'évaluation ; les dépôts contiennent le code et la documentation, jamais les données. · *These are prototypes under evaluation; the repositories hold code and documentation, never the data.*
+
 ## Nos principes · Our principles
 
 - **Hors ligne d'abord · Offline first** : des outils qui fonctionnent avec une connexion faible.
