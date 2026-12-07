@@ -70,6 +70,14 @@ Notre équipe développe des assistants IA qui répondent, en français ou en an
 
 Ce sont des prototypes en cours d'évaluation ; les dépôts contiennent le code et la documentation, jamais les données. Les captures d'écran utilisent des données inventées : aucun chiffre n'y est réel. · *These are prototypes under evaluation; the repositories hold code and documentation, never the data. The screenshots use invented data: no figure in them is real.*
 
+### En préparation · In preparation
+
+- **Analyse de la sécurité alimentaire · Food security analysis** : pour les services nationaux d'information sur la sécurité alimentaire et leurs partenaires, indicateurs d'enquêtes, comparaisons entre cycles de même saison et tableaux pour l'analyse du Cadre Harmonisé ; la classification en phases reste aux cellules nationales d'analyse. · *For national food security information services and their partners: survey indicators, comparisons between rounds of the same season, and tables for Cadre Harmonisé analysis; phase classification stays with the national analysis teams.*
+- **Alertes agro-climatiques · Agro-climatic alerts** : explique les alertes et les prévisions de rendement par commune, toujours avec leur incertitude, et rédige des projets de bulletins SMS qu'une personne valide avant tout envoi ; aucune prévision météorologique, elles viennent des services météorologiques nationaux. · *Explains alerts and yield forecasts by commune, always with their uncertainty, and drafts SMS bulletins that a person approves before anything is sent; no weather forecasts, which come from national meteorological services.*
+- **Harmonisation d'enquêtes · Survey harmonisation** : propose la correspondance entre les variables d'un nouveau cycle d'enquête et celles des cycles précédents, et signale les changements de définition ; une personne révise chaque proposition, et seuls les questionnaires et les métadonnées sont lus. · *Proposes how the variables of a new survey round match earlier rounds and flags changes in definitions; a person reviews every proposal, and only questionnaires and metadata are read.*
+
+Ces trois agents sont en conception et aucun n'est encore utilisé ; ils suivent les mêmes principes que les exemples ci-dessus. · *These three agents are being designed and none is in use yet; they follow the same principles as the examples above.*
+
 ## Nos principes · Our principles
 
 - **Hors ligne d'abord · Offline first** : des outils qui fonctionnent avec une connexion faible.
