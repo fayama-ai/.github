@@ -32,8 +32,8 @@ Basée à Dakar (Sénégal), FAYAMA.AI transforme des données dispersées (imag
   *Sentinel-2 imagery, CHIRPS rainfall, ERA5 reanalysis and WaPOR indicators, combined with field surveys.*
 - **Validé sur le terrain · Validated in the field** : des pilotes avec des coopératives au Sénégal et au Burkina Faso pendant la saison des pluies 2027, avec une mesure des erreurs de prévision avant toute mise à l'échelle.
   *Pilots with cooperatives in Senegal and Burkina Faso during the 2027 rainy season, measuring forecast errors before any scale-up.*
-- **Intégré aux systèmes existants · Built into existing systems** : des interfaces ouvertes pour travailler avec les services nationaux de météorologie, de statistique et de conseil agricole, et des résultats documentés selon les cadres d'assurance qualité de la statistique officielle.
-  *Open interfaces to work with national meteorological, statistical and agricultural advisory services, with outputs documented against official statistics quality assurance frameworks.*
+- **Intégré aux systèmes existants · Built into existing systems** : des interfaces ouvertes pour travailler avec les services nationaux de météorologie, de statistique et de conseil agricole, en nous branchant sur les outils publics existants plutôt qu'en ajoutant une application de plus. Des résultats documentés selon les cadres d'assurance qualité de la statistique officielle et exprimés dans les indicateurs publics des stratégies nationales et de la revue biennale du PDDAA.
+  *Open interfaces to work with national meteorological, statistical and agricultural advisory services, connecting to existing public tools rather than adding one more app. Outputs documented against official statistics quality assurance frameworks and reported in the public indicators of national strategies and the CAADP biennial review.*
 
 Institutions, coopératives, chercheurs et bailleurs intéressés par ces travaux : nous cherchons des partenaires.
 *Institutions, cooperatives, researchers and funders interested in this work: we are looking for partners.*
