@@ -63,14 +63,12 @@ Notre équipe développe des assistants IA qui répondent, en français ou en an
 
 *Our team builds AI assistants that answer questions, in French or English, about food security and public health data. Every answer is traceable: the model reads aggregate data through read-only tools, figures come from those tools and cautions stay visible. No individual data is sent to the model.*
 
-| Assistant | Domaine · Domain |
+| | |
 |---|---|
-| [ensa-chad-data-assistant](https://github.com/Abson-dev/ensa-chad-data-assistant) | Enquêtes de sécurité alimentaire au Tchad · *Food security surveys in Chad* |
-| [wfp-chad-data-assistant](https://github.com/Abson-dev/wfp-chad-data-assistant) | Enquêtes de résilience au Tchad · *Resilience surveys in Chad* |
-| [mdo-niger-assistant](https://github.com/Abson-dev/mdo-niger-assistant) | Surveillance des maladies au Niger · *Disease surveillance in Niger* |
-| [ituri-assistant](https://github.com/Abson-dev/ituri-assistant) | Surveillance épidémiologique en Ituri (RDC) · *Disease surveillance in Ituri, DRC* |
+| <a href="https://github.com/Abson-dev/ensa-chad-data-assistant"><img src="https://raw.githubusercontent.com/fayama-ai/web-fayama-ai/main/public/images/agents/ensa-chad-data-assistant.webp" alt="Capture sur données inventées · Screenshot on invented data: Food security surveys in Chad" width="420"></a><br>[ensa-chad-data-assistant](https://github.com/Abson-dev/ensa-chad-data-assistant)<br>Enquêtes de sécurité alimentaire au Tchad · *Food security surveys in Chad* | <a href="https://github.com/Abson-dev/wfp-chad-data-assistant"><img src="https://raw.githubusercontent.com/fayama-ai/web-fayama-ai/main/public/images/agents/wfp-chad-data-assistant.webp" alt="Capture sur données inventées · Screenshot on invented data: Resilience surveys in Chad" width="420"></a><br>[wfp-chad-data-assistant](https://github.com/Abson-dev/wfp-chad-data-assistant)<br>Enquêtes de résilience au Tchad · *Resilience surveys in Chad* |
+| <a href="https://github.com/Abson-dev/mdo-niger-assistant"><img src="https://raw.githubusercontent.com/fayama-ai/web-fayama-ai/main/public/images/agents/mdo-niger-assistant.webp" alt="Capture sur données inventées · Screenshot on invented data: Disease surveillance in Niger" width="420"></a><br>[mdo-niger-assistant](https://github.com/Abson-dev/mdo-niger-assistant)<br>Surveillance des maladies au Niger · *Disease surveillance in Niger* | <a href="https://github.com/Abson-dev/ituri-assistant"><img src="https://raw.githubusercontent.com/fayama-ai/web-fayama-ai/main/public/images/agents/ituri-assistant.webp" alt="Capture sur données inventées · Screenshot on invented data: Disease surveillance in Ituri, DRC" width="420"></a><br>[ituri-assistant](https://github.com/Abson-dev/ituri-assistant)<br>Surveillance épidémiologique en Ituri (RDC) · *Disease surveillance in Ituri, DRC* |
 
-Ce sont des prototypes en cours d'évaluation ; les dépôts contiennent le code et la documentation, jamais les données. · *These are prototypes under evaluation; the repositories hold code and documentation, never the data.*
+Ce sont des prototypes en cours d'évaluation ; les dépôts contiennent le code et la documentation, jamais les données. Les captures d'écran utilisent des données inventées : aucun chiffre n'y est réel. · *These are prototypes under evaluation; the repositories hold code and documentation, never the data. The screenshots use invented data: no figure in them is real.*
 
 ## Nos principes · Our principles
 
